@@ -33,7 +33,7 @@ export const weatherAgent = new Agent({
   model: google("gemini-2.5-flash-image-preview"),
   memory: new Memory({
     storage: new LibSQLStore({
-      url: "file:../mastra.db",
+      url: "file:../../mastra.db",
     }),
   }),
 
